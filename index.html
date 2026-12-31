@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teacher Portfolio | RSMC</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" type="image/png" href="icon.png?v=1"><link rel="apple-touch-icon" href="icon.png?v=1">
+<style>
+:root{color-scheme:light;--k:#006166;--g:#00D47D;--p:#7D4FC4;--c:#FF7D54;--y:#FFD169;--bg:#F1F3F2;--line:#D3E0DF}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--k);font:17px/1.65 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.25;font-weight:700}p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--p);outline-offset:2px}
+.btn{min-height:48px;padding:11px 24px 5px;border-radius:8px;border:0;background:var(--k);color:#fff;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.alt{background:#fff;color:var(--k);border:1.5px solid var(--k)}.btn:disabled{opacity:.5;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--bg);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:stretch;min-height:430px;gap:24px}
+.hero .txt{padding:28px 0 36px;display:flex;flex-direction:column;align-items:flex-start}
+.bar{display:flex;width:100%;justify-content:space-between;align-items:flex-start}
+.bar img{width:150px;height:auto;display:block}
+.hero h1{font-size:clamp(34px,5vw,52px);margin:36px 0 10px}
+.hero p{max-width:44ch;font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.art{background:url(hero.png) center/cover no-repeat;margin-inline-end:calc((min(100vw,1160px) - 100vw)/2 - 20px)}
+[dir=rtl] .art{transform:scaleX(-1)}
+.lang{border:1.5px solid var(--k);background:transparent;border-radius:8px;min-height:44px;padding:7px 18px 1px;font-weight:700;cursor:pointer}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.hero .txt{padding:20px 0 24px}.hero h1{margin-top:24px}.art{height:170px;margin-inline:-20px;background-position:center}.bar img{width:150px}}
+</style>
+<header class="hero"><div class="wrap">
+<div class="txt"><div class="bar"><img src="logo-light.png" alt="مدارس الرياض مدينة مسك Riyadh Schools Misk City"><button class="lang" id="lang">العربية</button></div>
+<h1 data-t="h1">Teacher Portfolio</h1>
+<p data-t="lead">Enter your details, attach your evidence and certificates, and get a PDF that is ready to share.</p>
+<div class="cta"><button class="btn" id="start" data-t="start">Start your portfolio</button></div></div>
+<div class="art" aria-hidden="true"></div>
+</div></header>
+
+<style>
+.steps{position:sticky;top:0;z-index:5;background:var(--k);color:#fff}
+.steps .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.steps button{flex:none;background:none;border:0;border-bottom:4px solid transparent;color:#fff;min-height:56px;padding:6px 12px 2px;cursor:pointer;font-size:16px;font-weight:500;white-space:nowrap}
+.steps button[aria-current]{border-color:var(--g);font-weight:700}
+.steps button.done::after{content:"";display:inline-block;width:9px;height:9px;background:var(--g);transform:rotate(45deg);margin-inline-start:9px}
+@media(min-width:1100px){.steps .wrap{max-width:1360px;justify-content:space-between}.steps button{font-size:15.5px;padding-inline:6px}}
+.steps button:focus-visible{outline-offset:-4px;outline-color:var(--y)}
+main{padding:36px 0 64px}
+main>.wrap{max-width:860px}
+.ex{background:var(--y);padding:10px 0}.ex .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.ex button{background:none;border:0;text-decoration:underline;font-weight:700;min-height:44px;cursor:pointer}
+main h2{font-size:32px;display:flex;align-items:center;gap:14px;margin-bottom:24px}
+main h2 svg{height:38px;width:auto;flex:none}[dir=rtl] main h2 svg{transform:scaleX(-1)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px}
+.f{grid-column:1/-1;display:block}.f.half{grid-column:span 1}
+.f>span,.lab{display:block;font-weight:700;font-size:16px;margin-bottom:5px}
+.f>span i{font-style:normal;color:#B93A12;font-weight:500;font-size:14.5px;margin-inline-start:6px}
+input:not([type=file]),textarea,select{width:100%;min-height:48px;padding:12px 13px 6px;border:1.5px solid #8FB4B3;border-radius:8px;background:#fff;font-size:17px}
+textarea{min-height:104px;resize:vertical;line-height:1.6;display:block}
+::placeholder{color:#5F8786;opacity:1}
+.eg{font-size:15.5px;line-height:1.55;margin:0 0 8px;padding:7px 12px 4px;background:var(--bg);border-radius:6px}.eg b{color:var(--p)}
+.intro{font-size:18px;margin:-10px 0 24px}
+.grid{align-items:end}
+.cnt{font-size:14.5px;margin-top:4px}
+.files{border:1.5px dashed #8FB4B3;border-radius:8px;padding:12px}
+.files.drag{background:var(--bg)}
+.files ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px}.files ul:empty{display:none}
+.files li{display:flex;align-items:center;gap:12px;font-size:15.5px}.files li img,.files li b{width:46px;height:46px;object-fit:cover;border-radius:4px;flex:none;background:var(--p);color:#fff;font-size:13px;display:grid;place-items:center}
+.files li span{flex:1;overflow-wrap:anywhere}
+.x{background:none;border:0;min-height:44px;padding:0 8px;color:#B93A12;font-weight:700;cursor:pointer;font-size:15.5px}
+.pick{display:inline-flex;align-items:center;min-height:44px;padding:7px 18px 1px;border-radius:8px;background:var(--bg);font-weight:700;cursor:pointer}.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:3px solid var(--p)}
+.item{border-top:1.5px solid var(--line);padding:20px 0 24px}.item .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.list{margin-bottom:34px}.list h3{font-size:22px;margin-bottom:12px}
+details.list{margin:0;border-bottom:1.5px solid var(--line)}
+summary{display:flex;align-items:center;gap:12px;min-height:64px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h3{margin:0;padding-top:5px;font-size:19px;flex:1}summary em{font-style:normal;font-size:15px;font-weight:700;background:var(--bg);border-radius:6px;padding:7px 12px 1px;flex:none}summary em.on{background:var(--g)}
+details .hint{margin-bottom:6px;font-size:16px}
+details>.btn{margin-bottom:22px}
+.stp{margin-top:36px}.upl{border-top:1px solid #cfdedd;margin-top:36px}.upl .stp{margin-top:28px}.upl p{margin:8px 0 18px}.upl .btn{background:var(--g);color:#00383B;font-size:22px;min-height:68px;padding:16px 40px 10px;border-radius:10px;gap:12px;box-shadow:0 6px 18px rgba(0,97,102,.28)}.upl .btn::before{content:"";width:24px;height:24px;margin-top:-6px;background:currentColor;clip-path:polygon(50% 0,92% 42%,62% 42%,62% 72%,38% 72%,38% 42%,8% 42%)}.upl .btn:hover{filter:brightness(1.06)}@media(max-width:560px){.upl .btn{width:100%}}
+fieldset{border:0;margin:0;padding:0}legend{padding:0}
+.picks{display:flex;flex-wrap:wrap;gap:8px}.picks label{position:relative;cursor:pointer}.picks input{position:absolute;opacity:0;inset:0;width:100%;height:100%;min-height:0;margin:0;cursor:pointer}.picks span{display:flex;align-items:center;min-height:44px;padding:7px 15px 2px;border:1.5px solid #8FB4B3;border-radius:8px;font-size:16px}.picks input:checked+span{background:var(--k);border-color:var(--k);color:#fff;font-weight:700}.picks input:focus-visible+span{outline:3px solid var(--p);outline-offset:2px}
+.best{margin:0 0 28px;padding:20px;background:var(--bg);border-radius:8px}.best legend{float:inline-start;width:100%;font-size:22px;font-weight:700}.best>p{clear:both}.rows{margin-top:10px}.rows label{display:flex;gap:14px;align-items:center;min-height:58px;padding:8px 0;border-top:1px solid var(--line);cursor:pointer}.rows input{width:24px!important;height:24px;min-height:0!important;flex:none;accent-color:var(--k)}.rows b{display:block;line-height:1.4}.rows small{font-size:15px}
+.more{border-style:dashed}.two{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}.item:first-child{border-top:0;padding-top:6px}
+.next{display:flex;justify-content:space-between;gap:12px;margin-top:36px}
+.flang{margin:0 0 24px}.flang legend{font-size:22px;font-weight:700;margin-bottom:10px}.flang .cnt{margin-top:10px}
+.save{font-size:15px;margin-top:16px}
+.todo{padding:0;margin:0 0 24px;list-style:none}.todo li{border-bottom:1px solid var(--line)}.todo button{width:100%;text-align:start;background:none;border:0;min-height:50px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}.todo button span{font-weight:700;text-decoration:underline}
+.meter{height:14px;background:var(--bg);border-radius:7px;overflow:hidden;margin:8px 0 22px}.meter div{height:100%;background:var(--g)}
+.big{font-size:44px;font-weight:700;line-height:1.1}
+.msg{padding:12px 16px;border-radius:8px;background:var(--bg);margin-top:18px}.msg.bad{background:#FFE3D9}
+.pages{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px;margin-top:12px}.pages canvas{flex:none;width:min(78vw,400px);height:auto;aspect-ratio:210/297;scroll-snap-align:center;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:560px){.f.half{grid-column:1/-1}main h2{font-size:27px}.next .btn{flex:1;padding-inline:12px}}
+</style>
+<nav class="steps" id="steps"><div class="wrap"></div></nav>
+<div class="ex" id="ex" hidden><div class="wrap"><strong data-t="exNote"></strong><button id="mine" data-t="mine"></button></div></div>
+<main><div class="wrap" id="main"></div></main>
+
+<style>footer{background:var(--k);color:#fff;min-height:96px;display:flex;align-items:center}footer .wrap{width:100%;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;font-weight:500}footer b{color:var(--g)}footer .by{display:flex;flex-direction:column;align-items:flex-end}footer small{font-size:11.5px;font-weight:400;opacity:.7}</style>
+<footer><div class="wrap"><span data-t="school">Riyadh Schools Misk City</span><div class="by"><b data-t="h1">Teacher Portfolio</b><small lang="en">Powered by Amal Daraiseh</small></div></div></footer>
+
+<script src="lib/tajawal.js"></script>
+<script>for(const[w,n]of[["Regular",400],["Medium",500],["Bold",700]]){const f=new FontFace("Tajawal",Uint8Array.from(atob(TAJAWAL[w]),c=>c.charCodeAt(0)),{weight:n});document.fonts.add(f)}</script>
+<script src="data.js?v=5"></script>
+<script src="examples.js?v=5"></script>
+<script src="lib/bidi.min.js" defer></script>
+<script src="lib/pdf-lib.min.js" defer></script>
+<script src="lib/fontkit.umd.min.js" defer></script>
+<script src="lib/pdf.min.js" defer></script>
+<script src="pdf.js?v=2" defer></script>
+<script src="app.js?v=5" defer></script>
+</body>
+</html>
